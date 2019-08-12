@@ -3,6 +3,8 @@ Currently, there are 3 things that you can customise:
 * Which sound bytes play for enabled sound events
 * Volume of played sounds
 
+By default, all sound events are enabled. There are also a few sound bytes selected by default.
+
 #### Enable/Disable Sound Events
 Simply start the app and click the "Change sounds" button.
 From there, you can enable or disable certain sound byte events by un-checking the corresponding checkbox.
