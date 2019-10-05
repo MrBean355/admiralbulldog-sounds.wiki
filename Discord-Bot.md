@@ -14,6 +14,10 @@ Once you've completed the above setup, join a voice channel. Make sure the bot h
 
 Type the `!roons` command. The bot will join your voice channel and will play the ROONS sound every 5 minutes.
 
+You can click the "Test" button to get the bot to play the ROONS sound straight away.
+
+![](https://raw.githubusercontent.com/MrBean355/admiralbulldog-sounds/master/docs/bot_settings.png)
+
 ## Available Commands
 - `!help` - provides a link to this web page
 - `!roons` - join your current voice channel
