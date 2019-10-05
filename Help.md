@@ -11,7 +11,7 @@ None yet!
 #### Suggestions
 * New sound event? Let me know!
 * App enhancement? Let me know!
-* New sound byte? I will keep the sound byte list in line with what exists on the [PlaySounds page](http://chatbot.admiralbulldog.live/playsounds), so unfortunately I won't accept suggestions for this. Check for a [new version](https://github.com/MrBean355/admiralbulldog-sounds/releases) if the app is missing a sound that exists on the PlaySounds page.
+* New sound byte? The app checks for new sound bytes (on the [PlaySounds page](https://chatbot.admiralbulldog.live/playsounds)) once per day, so your app will have the same sounds as on the [PlaySounds page](https://chatbot.admiralbulldog.live/playsounds). Therefore, I unfortunately won't accept suggestions for new sounds.
 
 #### Contact Details
 * Preferred method: create an [issue](https://github.com/MrBean355/admiralbulldog-sounds/issues) on this GitHub page.
