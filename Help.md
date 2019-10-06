@@ -15,4 +15,4 @@ None yet!
 
 #### Contact Details
 * Preferred method: create an [issue](https://github.com/MrBean355/admiralbulldog-sounds/issues) on this GitHub page.
-* Alternative method: private message me on my [Discord server](https://github.com/MrBean355/admiralbulldog-sounds/blob/develop/discord.gg/V6JzdJ5).
+* Alternative method: private message me on my [Discord server](https://discord.gg/V6JzdJ5).
