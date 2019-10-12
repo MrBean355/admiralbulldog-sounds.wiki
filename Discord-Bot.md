@@ -3,20 +3,24 @@ There's a custom [Discord](http://discordapp.com) bot which can join your voice 
 ## Initial Setup
 0. Ensure you've correctly [set up the app](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Installation) to play sounds.
 1. Invite the bot to your Discord server: [click me](https://discordapp.com/api/oauth2/authorize?client_id=602822492695953491&scope=bot&permissions=1)
-2. Once you can see that the bot has joined, type the `!magic` command in a Discord text channel.
+2. Once you can see that the bot has joined, type the `!magic` command in a Discord text channel. Make sure the bot has the correct permissions to be able to read & send messages!
 3. The bot will send you a private message with your magic token. Copy this now. Don't give this out to other people!
 4. Open the app and click "Discord bot".
 5. Tick the box to enable the bot, and paste your magic token in the text box.
 6. Click "Save" and you're good to go!
 
-## Bot Usage
-Once you've completed the above setup, join a voice channel. Make sure the bot has the correct Discord permissions to join it as well!
-
-Type the `!roons` command. The bot will join your voice channel and will play the ROONS sound every 5 minutes.
-
-You can click the "Test" button to get the bot to play the ROONS sound straight away.
-
 ![](https://raw.githubusercontent.com/MrBean355/admiralbulldog-sounds/master/docs/bot_settings.png)
+
+## Bot Usage
+1. Once you've completed the set up (above), join a voice channel in your Discord server.
+2. Type the `!roons` command in a text channel (make sure the bot has the permission to read & send messages).
+3. The bot should join your voice channel if everything went well.
+4. In the app, click "Discord bot" and then the "Test" button.
+5. If everything's working, you should hear the bot play a random sound.
+6. Next you need to decide which sound events to play through Discord (for example, the bounty runes sound event).
+7. Click the "Change sounds" button, then the cog icon for a sound event.
+8. Tick the "Play through Discord" check box.
+9. Click "Save".
 
 ## Available Commands
 - `!help` - provides a link to this web page
