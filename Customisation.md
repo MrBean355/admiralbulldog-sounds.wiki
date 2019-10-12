@@ -1,6 +1,7 @@
-Currently, there are 3 things that you can customise:
+Currently, there are 4 things that you can customise:
 * Which sound events are enabled
-* Which sound bytes play for enabled sound events
+* Which sound events are played through Discord
+* Which sound bytes play for each event
 * Volume of played sounds
 
 By default, all sound events are enabled. There are also a few sound bytes selected by default.
