@@ -36,10 +36,11 @@ The app can theoretically run on all operating systems (Windows, Mac & Linux). Y
 #### Test Your Setup
 1. Open the app by double-clicking the downloaded `.jar` file.
 2. Note that a `config.json` file is created which stores your settings. If you move or delete this file, all of your settings will be lost!
-3. Open Dota 2.
-4. Enter Hero Demo Mode.
-5. If you see this screen, you're ready to go:<br/>
-![Complete](https://raw.githubusercontent.com/MrBean355/admiralbulldog-sounds/develop/docs/setup_complete.png)
-6. You can also trigger one of the events mentioned above to hear the sound (e.g. use Smoke of Deceit). 
-7. If the app doesn't show the above screen after entering Hero Demo Mode, carefully go through the setup steps again.
-8. Still no luck? Check out the "Help" wiki page.
+3. The app will download all available PlaySounds on first launch. They will be placed inside the "sounds" folder. If you move/rename/delete this folder, all sounds will be downloaded again.
+4. Open Dota 2.
+5. Enter Hero Demo Mode.
+6. If you see this screen, you're ready to go:<br/>
+![Complete](https://i.imgur.com/8KkTp63.png)
+7. You can also trigger one of the events mentioned above to hear the sound (e.g. use Smoke of Deceit). 
+8. If the app doesn't show the above screen after entering Hero Demo Mode, carefully go through the setup steps again.
+9. Still no luck? Check out the "Help" wiki page.
