@@ -27,8 +27,6 @@ There's a custom [Discord](http://discordapp.com) bot which can join your voice 
 - `!roons` - join your current voice channel
 - `!seeya` - leave the current voice channel
 - `!magic` - private message you with your magic token
-- `!volume` - check the bot's current volume
-- `!volume {value}` - set the bot's volume (e.g. `!volume 50`), min is `0`, max is `100`, default is `35`
 
 ## Bugs
 If you encounter any issues, please file a bug at the "Issues" tab above!
