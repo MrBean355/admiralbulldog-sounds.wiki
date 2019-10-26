@@ -7,7 +7,6 @@ There's a custom [Discord](http://discordapp.com) bot which can join your voice 
 3. The bot will send you a private message with your magic token. Copy this now. Don't give this out to other people!
 4. Open the app and click "Discord bot".
 5. Tick the box to enable the bot, and paste your magic token in the text box.
-6. Click "Save" and you're good to go!
 
 ![](https://user-images.githubusercontent.com/6640530/67416611-6dbe5d00-f5c7-11e9-811b-0ffc9f2fd6b4.png)
 
