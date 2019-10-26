@@ -7,6 +7,7 @@ There's a custom [Discord](http://discordapp.com) bot which can join your voice 
 3. The bot will send you a private message with your magic token. Copy this now. Don't give this out to other people!
 4. Open the app and click "Discord bot".
 5. Tick the box to enable the bot, and paste your magic token in the text box.
+6. Tick the box next to each sound event you want to play through Discord instead of on your computer.
 
 ![](https://user-images.githubusercontent.com/6640530/67416611-6dbe5d00-f5c7-11e9-811b-0ffc9f2fd6b4.png)
 
@@ -14,12 +15,10 @@ There's a custom [Discord](http://discordapp.com) bot which can join your voice 
 1. Once you've completed the set up (above), join a voice channel in your Discord server.
 2. Type the `!roons` command in a text channel (make sure the bot has the permission to read & send messages).
 3. The bot should join your voice channel if everything went well.
-4. In the app, click "Discord bot" and then the "Test" button.
-5. If everything's working, you should hear the bot play a random sound.
-6. Next you need to decide which sound events to play through Discord (for example, the bounty runes sound event).
-7. Click the "Change sounds" button, then the cog icon for a sound event.
-8. Tick the "Play through Discord" check box.
-9. Click "Save".
+4. The bot will play sounds whenever one of the events you selected happens in the game.
+5. You can also make use of the Discord sound board to manually play any sound of your choice.
+
+![](https://i.imgur.com/tN409jq.png)
 
 ## Available Commands
 - `!help` - provides a link to this web page
