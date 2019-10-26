@@ -9,7 +9,7 @@ There's a custom [Discord](http://discordapp.com) bot which can join your voice 
 5. Tick the box to enable the bot, and paste your magic token in the text box.
 6. Click "Save" and you're good to go!
 
-![](https://raw.githubusercontent.com/MrBean355/admiralbulldog-sounds/master/docs/bot_settings.png)
+![](https://user-images.githubusercontent.com/6640530/67416611-6dbe5d00-f5c7-11e9-811b-0ffc9f2fd6b4.png)
 
 ## Bot Usage
 1. Once you've completed the set up (above), join a voice channel in your Discord server.
