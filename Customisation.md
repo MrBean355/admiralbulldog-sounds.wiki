@@ -21,7 +21,7 @@ When that event happens, one of the selected sounds will get randomly chosen to 
 
 If you've got the [Discord bot](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Discord-Bot) set up, you can tick the "Play through Discord" box to have this specific sound event played through Discord.
 
-![Choose sounds](https://i.imgur.com/oHWmAMU.png)
+![Choose sounds](https://i.imgur.com/67Mqj45.png)
 
 Remember to click "Save" when you're done choosing sounds!
 
