@@ -1,4 +1,4 @@
-- [Welcome](Welcome)
+- [Home](Home)
 - [Installation](Installation)
 - [Discord Bot](Discord-Bot)
 - [Customisation](Customisation)
