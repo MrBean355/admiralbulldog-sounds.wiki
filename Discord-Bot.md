@@ -1,24 +1,35 @@
-There's a custom [Discord](http://discordapp.com) bot which can join your voice channel and play sound bytes through Discord!
+There's also a [Discord](http://discordapp.com) bot which can join your voice channel and play your chosen sounds through Discord instead of on your computer!
 
 ## Initial Setup
-0. Ensure you've correctly [set up the app](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Installation) to play sounds.
-1. Invite the bot to your Discord server: [click me](https://discordapp.com/api/oauth2/authorize?client_id=602822492695953491&scope=bot&permissions=1)
-2. Once you can see that the bot has joined, type the `!magic` command in a Discord text channel. Make sure the bot has the correct permissions to be able to read & send messages!
-3. The bot will send you a private message with your magic token. Copy this now. Don't give this out to other people!
-4. Open the app and click "Discord bot".
-5. Tick the box to enable the bot, and paste your magic token in the text box.
-6. Tick the box next to each sound event you want to play through Discord instead of on your computer.
-
-![](https://user-images.githubusercontent.com/6640530/67416611-6dbe5d00-f5c7-11e9-811b-0ffc9f2fd6b4.png)
+0. Ensure you've correctly [set up the app](../Installation) to play sounds.
+1. Open the app by double-clicking the downloaded `.jar` file.
+2. Click the "Discord bot" button.
+3. Click the "Invite bot to server" text.
+4. You'll be taken to the official Discord website. Authorize the bot to join your server.
+5. The bot should now appear in your server:<br/>
+![](https://i.imgur.com/2zFs8T6.png)
+6. Type the `!magic` command in a text channel that the bot can access.
+7. The bot will send you a private message with your "magic number". Copy this now.
+8. Paste the magic number in the text box on the Discord bot setup screen.
+9. You're good to go with the Discord bot!
 
 ## Bot Usage
-1. Once you've completed the set up (above), join a voice channel in your Discord server.
-2. Type the `!roons` command in a text channel (make sure the bot has the permission to read & send messages).
-3. The bot should join your voice channel if everything went well.
+1. Join a voice channel in your Discord server. Make sure the bot can also join & speak in that channel!
+2. Type the `!roons` command in a text channel that the bot can access.
+3. The bot will join your voice channel and play the sounds you've chosen.
 4. The bot will play sounds whenever one of the events you selected happens in the game.
-5. You can also make use of the Discord sound board to manually play any sound of your choice.
+5. The sound board can be used to manually play any sound through Discord.
+6. When you're done, type the `!seeya` command to disconnect the bot from the voice channel.
 
-![](https://i.imgur.com/tN409jq.png)
+## Bot Customisation
+1. Tick the sound events that you want to be played through Discord:<br/>
+![](https://user-images.githubusercontent.com/6640530/67416611-6dbe5d00-f5c7-11e9-811b-0ffc9f2fd6b4.png)
+2. Un-ticked sounds will still be played on your computer.
+3. To configure the sound board, click the "Sound board" button.
+4. Click the "Choose sounds" button.
+5. Tick any sounds that you'd like to appear on the sound board.
+6. Click "Save". You will now see your chosen sounds on the sound board.
+7. Click any sound to play it through Discord.
 
 ## Available Commands
 - `!help` - provides a link to this web page
@@ -36,13 +47,6 @@ If you aren't hearing the sound effect in Discord, there are a few things to try
 This might mean that it is offline for maintenance. Check back a bit later and hopefully it will be online again.
 
 Please log an issue (on the "Issues" tab above) if the bot is down for an extended period of time.
-
-#### Bot Not Replying
-If the bot isn't replying to your commands, make sure that it has the correct Discord permissions to be able to **view and send** messages in your text channel.
-
-#### Bot Not Joining Voice Channel
-
-If the bot is replying but not joining the voice channel, make sure that it has the correct Discord permissions to be able to **join and speak** in your voice channel.
 
 #### Sound Effect Not Playing
 - Make sure the bot is actually in your current voice channel (use the `!roons` command).
