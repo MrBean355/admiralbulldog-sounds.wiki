@@ -1,0 +1,6 @@
+- [Welcome](Welcome)
+- [Installation](Installation)
+- [Discord Bot](Discord-Bot)
+- [Customisation](Customisation)
+- [App Updates](App-Updates)
+- [Help](Help)
