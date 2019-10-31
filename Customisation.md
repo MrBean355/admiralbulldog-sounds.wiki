@@ -14,7 +14,7 @@ When that event happens, one of the selected sounds will get randomly chosen to 
 Remember to click "Save" when you're done choosing sounds!
 
 ## Discord Bot
-Please see the [Discord Bot page](../Discord-Bot).
+Please see the [Discord Bot page](Discord-Bot).
 
 ## Change The Volume
 Simply start the app and click the "Change sounds" button. The volume can be adjusted using the slider. Note that this volume does **not** affect sounds played through Discord. 
