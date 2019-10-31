@@ -1,7 +1,7 @@
 #### Problems
 If the app isn't working as expected, try the following in order:
-1. Make sure you've correctly followed the instructions on the "Installation" wiki page.
-2. Make sure you're running the [latest version](https://github.com/MrBean355/admiralbulldog-sounds/releases).
+1. Make sure you've correctly followed the instructions on the [Installation](../Installation) wiki page.
+2. Make sure you're running the [latest version](https://github.com/MrBean355/admiralbulldog-sounds/releases/latest).
 3. Check the "Known Issues" section below for a possible solution.
 4. Please contact me so I can sort the issue out. When the app encounters an error, it will create a `crash_log.txt` file in the same folder. Please include that when contacting me. See the "Contact Details" section below.
 
