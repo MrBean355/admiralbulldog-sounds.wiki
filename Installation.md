@@ -1,11 +1,11 @@
 #### Requirements
 The app can run on all operating systems (Windows, Mac & Linux). You'll need to have [Java](https://www.oracle.com/technetwork/java/javase/downloads/index.html) installed on your machine. I strongly recommend having Java 8 or higher.
 
-#### Download
+## Download
 1. Download the `.jar` file for the [latest release](https://github.com/MrBean355/admiralbulldog-sounds/releases/latest).
 2. Move the downloaded file to somewhere easy to access (e.g. on your desktop).
 
-#### First Time Run
+## First Time Run
 1. **Important**: close Dota 2.
 2. Open the app by double-clicking the downloaded `.jar` file.
     - Note that a "config.json" and "sounds" folder are created in the same folder as the `.jar` file.
@@ -15,7 +15,7 @@ The app can run on all operating systems (Windows, Mac & Linux). You'll need to 
 5. The app will prompt you to locate your Dota 2 installation folder. Find it and select it.
 6. If all went well, you'll see a message saying it was successfully installed.
 
-#### Test Your Setup
+## Test Your Setup
 1. Open the app by double-clicking the downloaded `.jar` file.
 2. Open Dota 2.
 3. Enter Hero Demo Mode.
