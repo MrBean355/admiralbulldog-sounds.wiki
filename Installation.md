@@ -1,4 +1,4 @@
-#### Requirements
+## Requirements
 The app can run on all operating systems (Windows, Mac & Linux). You'll need to have [Java](https://www.oracle.com/technetwork/java/javase/downloads/index.html) installed on your machine. I strongly recommend having Java 8 or higher.
 
 ## Download
