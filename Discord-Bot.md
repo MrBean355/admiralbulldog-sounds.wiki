@@ -4,14 +4,15 @@ There's also a [Discord](http://discordapp.com) bot which can join your voice ch
 0. Ensure you've correctly [set up the app](Installation) to play sounds.
 1. Open the app by double-clicking the downloaded `.jar` file.
 2. Click the "Discord bot" button.
-3. Click the "Invite bot to server" text.
-4. You'll be taken to the official Discord website. Authorize the bot to join your server.
-5. The bot should now appear in your server:<br/>
+3. Tick the box to enable the bot.
+4. Click the "Invite bot to server" text.
+5. You'll be taken to the official Discord website. Authorize the bot to join your server.
+6. The bot should now appear in your server:<br/>
 ![](https://i.imgur.com/2zFs8T6.png)
-6. Type the `!magic` command in a text channel that the bot can access.
-7. The bot will send you a private message with your "magic number". Copy this now.
-8. Paste the magic number in the text box on the Discord bot setup screen.
-9. You're good to go with the Discord bot!
+7. Type the `!magic` command in a text channel that the bot can access.
+8. The bot will send you a private message with your "magic number". Copy this now.
+9. Paste the magic number in the text box on the Discord bot setup screen.
+10. You're good to go with the Discord bot!
 
 ## Bot Usage
 1. Join a voice channel in your Discord server. Make sure the bot can also join & speak in that channel!
