@@ -1,7 +1,7 @@
 There's also a [Discord](http://discordapp.com) bot which can join your voice channel and play your chosen sounds through Discord instead of on your computer!
 
 ## Initial Setup
-0. Ensure you've correctly [set up the app](../Installation) to play sounds.
+0. Ensure you've correctly [set up the app](Installation) to play sounds.
 1. Open the app by double-clicking the downloaded `.jar` file.
 2. Click the "Discord bot" button.
 3. Click the "Invite bot to server" text.
