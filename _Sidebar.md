@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Discord Bot](Discord-Bot)
+- [Dota Mod](Dota-Mod)
 - [Customisation](Customisation)
 - [App Updates](App-Updates)
 - [Help](Help)
