@@ -11,9 +11,8 @@ The app can run on all operating systems (Windows, Mac & Linux). You'll need to 
     - Note that a "config.json" file and a "sounds" folder are created in the same folder as the `.jar` file.
     - Please don't touch them; they are needed by the app so it can run properly.
 3. Once the sounds have finished downloading, click "Done".
-4. Click the "Install" text.
-5. The app will prompt you to locate your Dota 2 installation folder. Find it and select it.
-6. If all went well, you'll see a message saying it was successfully installed.
+4. The app will prompt you to locate your Dota 2 installation folder. Find it and select it.
+5. If all went well, you'll see a message saying it was successfully installed.
 
 ## Test Your Setup
 1. Open the app by double-clicking the downloaded `.jar` file.
