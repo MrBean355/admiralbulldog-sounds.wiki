@@ -50,10 +50,10 @@ TODO: Add preview
 TODO: Add preview
 
 ## Others
-#### TriHard chat wheel
+### TriHard Chat Wheel
 ![Preview](https://i.imgur.com/IBbKBqn.jpg)
 
-#### TreeHard talent tree
+### TreeHard Talent Tree
 TODO: Add preview
 
 # Problems
