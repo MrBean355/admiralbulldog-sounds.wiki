@@ -9,7 +9,7 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 # What's in the Mod
 ## Sounds
 TODO: Add previews
-- Beastmaster - Primal Roar -> "awoo" PlaySound
+- [Beastmaster - Primal Roar](https://youtu.be/9JiJgG0Ja1A)
 - Crystal Maiden - Freezing Field -> "raaaaahhhhh"
 - Earthshaker - Echo Slam -> "skadoosh!" PlaySound
 - Enigma - Black Hole -> "Black Hooole!"
