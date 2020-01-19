@@ -8,6 +8,7 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 
 # What's in the Mod
 ## Sounds
+TODO: Add previews
 - Beastmaster - Primal Roar -> "awoo" PlaySound
 - Crystal Maiden - Freezing Field -> "raaaaahhhhh"
 - Earthshaker - Echo Slam -> "skadoosh!" PlaySound
@@ -18,22 +19,42 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 - Nature's Prophet - Teleportation -> "seeya losers" PlaySound
 - Witch Doctor - Death Ward -> [Witch Doctor Sings a Song](https://www.youtube.com/watch?v=HmZYgqBp1gI)
 
-## Items
-- Black King Bar -> sadKEK Bar
-- Hand of Midas -> GorpPidas
+## Heroes
+### Ancient Apparition
+TODO: Add preview
 
-## Text
-- Ancient Apparition -> Ronnie Coleman
-- Treant Protector -> Trent Protector of Minorities
-- Tip message -> Git gud scrub sadKEK
-- Bounty rune tooltip -> DA ROONS haHAA
-- Game is paused -> ResidentSleeper
-- Post-game survey screen
-- Server locations
+### Treant Protector
+TODO: Add preview
+
+## Items
+### Black King Bar
+![Preview](https://i.imgur.com/xBjgVvx.png)
+
+### Hand of Midas
+![Preview](https://i.imgur.com/oBSdvKP.png)
+
+## General Text
+### Game is Paused
+![Preview](https://i.imgur.com/zIPQFcg.png)
+
+### Bounty Rune
+![Preview](https://i.imgur.com/b1U74qN.jpg)
+
+### Tipping
+TODO: Add preview
+
+### Post-game Survey
+TODO: Add preview
+
+### Server Locations
+TODO: Add preview
 
 ## Others
-- TriHard chat wheel
-- TreeHard talent tree
+#### TriHard chat wheel
+![Preview](https://i.imgur.com/IBbKBqn.jpg)
+
+#### TreeHard talent tree
+TODO: Add preview
 
 # Problems
 It's likely that as Dota releases updates, you'll see some strange text in game until there's a new mod update. You can disable the mod until there's a new update released.
