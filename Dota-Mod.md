@@ -21,10 +21,10 @@ TODO: Add previews
 
 ## Heroes
 ### Ancient Apparition
-TODO: Add preview
+![Preview](https://i.imgur.com/yfU5uE4.jpg)
 
 ### Treant Protector
-TODO: Add preview
+![Preview](https://i.imgur.com/3WtQ8NM.jpg)
 
 ## Items
 ### Black King Bar
