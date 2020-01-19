@@ -41,13 +41,17 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 ![Preview](https://i.imgur.com/b1U74qN.jpg)
 
 ### Tipping
-TODO: Add preview
+![Preview](https://i.imgur.com/PijQbMQ.jpg)
 
 ### Post-game Survey
 TODO: Add preview
 
 ### Server Locations
-TODO: Add preview
+#### Matchmaking
+![Preview](https://i.imgur.com/gGICrNR.png)
+
+#### Custom Lobby
+![Preview](https://i.imgur.com/6wUeCjb.png)
 
 ## Others
 ### TriHard Chat Wheel
