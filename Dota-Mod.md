@@ -54,7 +54,7 @@ TODO: Add preview
 ![Preview](https://i.imgur.com/IBbKBqn.jpg)
 
 ### TreeHard Talent Tree
-TODO: Add preview
+![Preview 1](https://i.imgur.com/NbNZs5k.png) ![Preview 2](https://i.imgur.com/nCkRd8h.png) ![Preview 3](https://i.imgur.com/b9IamsS.png) ![Preview 4](https://i.imgur.com/b97CpO6.png)
 
 # Problems
 It's likely that as Dota releases updates, you'll see some strange text in game until there's a new mod update. You can disable the mod until there's a new update released.
