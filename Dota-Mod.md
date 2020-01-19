@@ -8,16 +8,15 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 
 # What's in the Mod
 ## Sounds
-TODO: Add previews
 - [Beastmaster - Primal Roar](https://youtu.be/9JiJgG0Ja1A)
-- Crystal Maiden - Freezing Field -> "raaaaahhhhh"
-- Earthshaker - Echo Slam -> "skadoosh!" PlaySound
-- Enigma - Black Hole -> "Black Hooole!"
-- Kunkka - X Marks the Spot -> "sike!" PlaySound
-- Kunkka - Ghost Ship -> "aaah" PlaySound
-- Naga Siren - Song of the Siren -> Bulldog singing "Fångad av en Stormvind"
-- Nature's Prophet - Teleportation -> "seeya losers" PlaySound
-- Witch Doctor - Death Ward -> [Witch Doctor Sings a Song](https://www.youtube.com/watch?v=HmZYgqBp1gI)
+- [Crystal Maiden - Freezing Field](https://youtu.be/-Vr9dB_6ysU)
+- [Earthshaker - Echo Slam](https://youtu.be/uHKxm3sjROQ)
+- [Enigma - Black Hole](https://youtu.be/a_b48BKdwvk)
+- [Kunkka - X Marks the Spot](https://youtu.be/q-UpcceMztQ)
+- [Kunkka - Ghost Ship](https://youtu.be/Abh-ZfFRhb8)
+- [Naga Siren - Song of the Siren](https://youtu.be/_Hyp7hwFYvQ)
+- [Nature's Prophet - Teleportation](https://youtu.be/OQvd1wlZm28)
+- [Witch Doctor - Death Ward](https://youtu.be/6_TWb65kjiY)
 
 ## Heroes
 ### Ancient Apparition
