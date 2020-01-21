@@ -1,10 +1,10 @@
 The app gives the ability to install a Dota 2 mod which customises the game by changing some sounds, icons and text. It aims to replicate what AdmiralBulldog's game looks like on his streams.
 
 # Installation
-1. Ensure you've got the [latest version of the app](https://github.com/MrBean355/admiralbulldog-sounds/releases/latest) up and running.
-2. Click "Dota mod" on the app's main screen.
-3. Tick the box to enable the mod.
-4. Restart Dota.
+0. Ensure you've got the [latest version of the app](https://github.com/MrBean355/admiralbulldog-sounds/releases/latest) up and running.
+1. Click "Dota mod" on the app's main screen.
+2. Tick the box to enable the mod.
+3. Restart Dota.
 
 # What's in the Mod
 ## Sounds
