@@ -55,7 +55,7 @@ TODO: "Ronnie Coleman here I come!" preview
 ![Preview](https://i.imgur.com/PijQbMQ.jpg)
 
 ### Post-game Survey
-TODO: Add preview
+![Preview](https://i.imgur.com/IfDcOCG.jpg)
 
 ### Server Locations
 #### Matchmaking
