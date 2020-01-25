@@ -33,6 +33,17 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 ### Hand of Midas
 ![Preview](https://i.imgur.com/oBSdvKP.png)
 
+## Chat Wheel
+### TriHard Background
+![Preview](https://i.imgur.com/IBbKBqn.jpg)
+
+### Weaver
+TODO: "Ronnie Coleman here I come!" preview
+
+### Dota Plus Sounds
+![Preview 1](https://i.imgur.com/iwsdJTg.png)
+![Preview 2](https://i.imgur.com/KecRCgg.jpg)
+
 ## General Text
 ### Game is Paused
 ![Preview](https://i.imgur.com/zIPQFcg.png)
@@ -54,8 +65,6 @@ TODO: Add preview
 ![Preview](https://i.imgur.com/6wUeCjb.png)
 
 ## Others
-### TriHard Chat Wheel
-![Preview](https://i.imgur.com/IBbKBqn.jpg)
 
 ### TreeHard Talent Tree
 ![Preview 1](https://i.imgur.com/NbNZs5k.png) ![Preview 2](https://i.imgur.com/nCkRd8h.png) ![Preview 3](https://i.imgur.com/b9IamsS.png) ![Preview 4](https://i.imgur.com/b97CpO6.png)
