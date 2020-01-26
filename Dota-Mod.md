@@ -48,6 +48,11 @@ TODO: "Ronnie Coleman here I come!" preview
 ![Preview 2](https://i.imgur.com/KecRCgg.jpg)
 
 ## General Text
+### Main Menu
+![Preview 1](https://i.imgur.com/vbWum7K.png)
+![Preview 2](https://i.imgur.com/A92mmxI.png)
+![Preview 3](https://i.imgur.com/OpgvnJV.png)
+
 ### Game is Paused
 ![Preview](https://i.imgur.com/zIPQFcg.png)
 
