@@ -33,6 +33,9 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 ### Hand of Midas
 ![Preview](https://i.imgur.com/oBSdvKP.png)
 
+### Enchanted Mango
+![Preview](https://i.imgur.com/fpvtuIa.png)
+
 ## Chat Wheel
 ### TriHard Background
 ![Preview](https://i.imgur.com/IBbKBqn.jpg)
