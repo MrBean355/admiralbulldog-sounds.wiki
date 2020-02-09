@@ -30,11 +30,18 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 ### Black King Bar
 ![Preview](https://i.imgur.com/xBjgVvx.png)
 
-### Hand of Midas
-![Preview](https://i.imgur.com/oBSdvKP.png)
-
 ### Enchanted Mango
 ![Preview](https://i.imgur.com/fpvtuIa.png)
+
+### Dagon
+![Preview 1](https://i.imgur.com/2mtDXNV.png)
+![Preview 2](https://i.imgur.com/ZqrN7mc.png)
+![Preview 3](https://i.imgur.com/Cf1DRTu.png)
+![Preview 4](https://i.imgur.com/tzdDKuz.png)
+![Preview 5](https://i.imgur.com/z4M8eEj.png)
+
+### Hand of Midas
+![Preview](https://i.imgur.com/oBSdvKP.png)
 
 ## Chat Wheel
 ### TriHard Background
@@ -64,6 +71,9 @@ TODO: "Ronnie Coleman here I come!" preview
 
 ### Post-game Survey
 ![Preview](https://i.imgur.com/IfDcOCG.jpg)
+
+### Report Player
+TODO: ForsenCD cheating preview
 
 ### Server Locations
 #### Matchmaking
