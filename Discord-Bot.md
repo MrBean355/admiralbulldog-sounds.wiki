@@ -36,7 +36,11 @@ There's also a [Discord](http://discordapp.com) bot which can join your voice ch
 - `!help` - provides a link to this web page
 - `!roons` - join your current voice channel
 - `!seeya` - leave the current voice channel
-- `!magic` - private message you with your magic token
+- `!magic` - send a private message you with your magic number
+- `!follow` - follow you when you join & leave voice channels (don't have to use `!roons` all the time)
+- `!unfollow` - stop following you
+- `!volume` - show the current volume
+- `!volume x` - set the current volume to x% (example: `!volume 50`)
 
 ## Bugs
 If you encounter any issues, please file a bug at the "Issues" tab above!
