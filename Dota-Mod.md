@@ -77,10 +77,10 @@ TODO: "Ronnie Coleman here I come!" preview
 
 ### Server Locations
 #### Matchmaking
-![Preview](https://i.imgur.com/gGICrNR.png)
+![Preview](https://i.imgur.com/yvAly9x.png)
 
 #### Custom Lobby
-![Preview](https://i.imgur.com/6wUeCjb.png)
+![Preview](https://i.imgur.com/tpUoHho.png)
 
 ## Others
 
