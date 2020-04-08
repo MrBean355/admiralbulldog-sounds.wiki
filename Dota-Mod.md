@@ -30,9 +30,6 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 ### Black King Bar
 ![Preview](https://i.imgur.com/xBjgVvx.png)
 
-### Enchanted Mango
-![Preview](https://i.imgur.com/fpvtuIa.png)
-
 ### Dagon
 ![Preview 1](https://i.imgur.com/2mtDXNV.png)
 ![Preview 2](https://i.imgur.com/ZqrN7mc.png)
@@ -40,8 +37,17 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 ![Preview 4](https://i.imgur.com/tzdDKuz.png)
 ![Preview 5](https://i.imgur.com/z4M8eEj.png)
 
+### Enchanted Mango
+![Preview](https://i.imgur.com/fpvtuIa.png)
+
 ### Hand of Midas
 ![Preview](https://i.imgur.com/oBSdvKP.png)
+
+### Mango Tree
+![Preview](https://i.imgur.com/kk0osvq.png)
+
+### Mask of Madness
+![Preview](https://i.imgur.com/wKuIcIy.png)
 
 ## Chat Wheel
 ### TriHard Background
