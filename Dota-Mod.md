@@ -44,9 +44,13 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 ![Preview](https://i.imgur.com/oBSdvKP.png)
 
 ### Mango Tree
+Thanks [u/kekwatcher2121](https://www.reddit.com/r/AdmiralBulldog/comments/fww98q/fatmangotree/)!
+
 ![Preview](https://i.imgur.com/kk0osvq.png)
 
 ### Mask of Madness
+Thanks [u/GambitOnReddit](https://www.reddit.com/r/AdmiralBulldog/comments/fajldy/mask_of_maldness/)!
+
 ![Preview](https://i.imgur.com/wKuIcIy.png)
 
 ## Chat Wheel
