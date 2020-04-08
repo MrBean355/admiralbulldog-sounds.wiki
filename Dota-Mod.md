@@ -57,8 +57,8 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 TODO: "Ronnie Coleman here I come!" preview
 
 ### Dota Plus Sounds
-![Preview 1](https://i.imgur.com/iwsdJTg.png)
-![Preview 2](https://i.imgur.com/KecRCgg.jpg)
+![Preview 1](https://i.imgur.com/Pc89Wma.png)
+![Preview 2](https://i.imgur.com/WnylQPm.png)
 
 ## General Text
 ### Main Menu
