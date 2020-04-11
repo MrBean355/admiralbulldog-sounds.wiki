@@ -8,7 +8,7 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 
 # What's in the Mod
 ## Sounds
-(click for previews)
+Some abilities have different sounds. Click the links for previews!
 - [Beastmaster - Primal Roar](https://youtu.be/9JiJgG0Ja1A)
 - [Crystal Maiden - Freezing Field](https://youtu.be/-Vr9dB_6ysU)
 - [Earthshaker - Echo Slam](https://youtu.be/uHKxm3sjROQ)
