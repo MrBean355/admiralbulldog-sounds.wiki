@@ -17,6 +17,7 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 - [Kunkka - Ghost Ship](https://youtu.be/Abh-ZfFRhb8)
 - [Naga Siren - Song of the Siren](https://youtu.be/_Hyp7hwFYvQ)
 - [Nature's Prophet - Teleportation](https://youtu.be/OQvd1wlZm28)
+- [Queen of Pain - Sonic Wave](https://youtu.be/Ae1NkcmnNfU)
 - [Witch Doctor - Death Ward](https://youtu.be/6_TWb65kjiY)
 
 ## Heroes
