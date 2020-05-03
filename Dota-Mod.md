@@ -27,9 +27,21 @@ Some abilities have different sounds. Click the links for previews!
 ### Treant Protector
 ![Preview](https://i.imgur.com/3WtQ8NM.jpg)
 
+### Old Icons
+#### Dazzle
+![Preview](https://i.imgur.com/1SBlC8I.png)
+#### Earthshaker
+![Preview](https://i.imgur.com/41rg5RW.png)
+#### Puck
+![Preview](https://i.imgur.com/tLkH1nN.png)
+#### Pudge
+![Preview](https://i.imgur.com/1BJyeG7.png)
+#### Sniper
+![Preview](https://i.imgur.com/XmEF7Jc.png)
+
 ## Items
 ### Black King Bar
-![Preview](https://i.imgur.com/xBjgVvx.png)
+![Preview](https://i.imgur.com/rbNo8ya.png)
 
 ### Dagon
 ![Preview 1](https://i.imgur.com/2mtDXNV.png)
@@ -53,6 +65,9 @@ Thanks [u/kekwatcher2121](https://www.reddit.com/r/AdmiralBulldog/comments/fww98
 Thanks [u/GambitOnReddit](https://www.reddit.com/r/AdmiralBulldog/comments/fajldy/mask_of_maldness/)!
 
 ![Preview](https://i.imgur.com/wKuIcIy.png)
+
+### Scythe of Vyse
+![Preview](https://i.imgur.com/2W4DzUW.png)
 
 ## Chat Wheel
 ### TriHard Background
