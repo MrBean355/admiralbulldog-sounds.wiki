@@ -96,7 +96,7 @@ TODO: "Ronnie Coleman here I come!" preview
 ![Preview](https://i.imgur.com/PijQbMQ.jpg)
 
 ### Post-game Survey
-![Preview](https://i.imgur.com/IfDcOCG.jpg)
+![Preview](https://i.imgur.com/07c1CSa.jpg)
 
 ### Report Player
 ![Preview](https://i.imgur.com/DTJXYFx.png)
