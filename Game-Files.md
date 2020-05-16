@@ -1,0 +1,10 @@
+Why does the app need to know where Dota is installed?
+
+## Game State Integration
+Dota 2 has a feature called *Game State Integration* (GSI). When enabled, Dota will constantly send the current game state to some application. This information is limited to general map data (e.g. current time) and data about the current hero being played. No data on allied or enemies heroes is sent, as this could easily be used to gain an unfair advantage.
+
+In order to enable this feature, the app creates a text file within your Dota 2 installation: `dota 2 beta/game/dota/cfg/gamestate_integration/`. This basically says to Dota: "Please send me data of the game's state". This data is then used to trigger the various sounds. For example, when the game time is 285 seconds (4 mins 45 seconds), play the bounty runes sound byte.
+
+Again, **this is a feature built into Dota 2**, nothing illegal! This is what the tournament organisers use to show those fancy overlays.
+
+You can find more information on GSI [here](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Game_State_Integration) (it goes to a CS: GO page, but the same applies to Dota).
