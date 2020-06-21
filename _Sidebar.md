@@ -2,6 +2,7 @@
 - [Installation](Installation)
 - [Discord Bot](Discord-Bot)
 - [Dota Mod](Dota-Mod)
+- [Dota Mod: Chat Wheel](Dota-Mod-~-Chat-Wheel)
 - [Customisation](Customisation)
 - [App Updates](App-Updates)
 - [Game Files](Game-Files)
