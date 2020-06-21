@@ -1,11 +1,20 @@
-_Work in progress._
-|  |  |
-| Original | Replacement |
-|----------|-------------|
+# Chat Wheel Replacements
+
+## Text Only
+These chat wheel messages have been replaced. They are the chat wheel items that don't play any sound, and are available to everyone.
+
+| Original  | Replacement |
+|-----------|-------------|
 | Stun now! | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! |
-| Frog | Bruh |
-| Crash and burn | Oh no no no PepeLaugh |
-| Crybaby | BabyRage |
-| Kiss | Fuck ♂ you |
-| Crowd Groan | Dude, cover the exits! Are you kidding me? Are you fucking kidding me?! |
-| Headshake | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! |
+
+## Text & Sound (Dota Plus)
+These chat wheel messages and associated audio have been replaced. They are the chat wheel items that are available through Dota Plus. The PlaySound column provides the name of the replacement sound as found on the [official PlaySounds page](https://chatbot.admiralbulldog.live/playsounds).
+
+| Original | Replacement | PlaySound |
+|----------|-------------|-----------|
+| Frog | Bruh | bruh |
+| Crash and burn | Oh no no no PepeLaugh | ohnonono |
+| Crybaby | BabyRage | babyrage |
+| Kiss | Fuck ♂ you | lowfuckyou |
+| Crowd Groan | Dude, cover the exits! Are you kidding me? Are you fucking kidding me?! | covertheexits |
+| Headshake | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! | malding |
