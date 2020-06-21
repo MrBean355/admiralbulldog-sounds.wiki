@@ -18,3 +18,12 @@ These chat wheel messages and associated sounds have been replaced. They are the
 | Kiss           | Fuck ♂ you                                                              | lowfuckyou    |
 | Crowd Groan    | Dude, cover the exits! Are you kidding me? Are you fucking kidding me?! | covertheexits |
 | Headshake      | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! | malding       |
+
+## Emoticon Replacements
+| Name | Original | Replacement |
+|------|----------|-------------|
+| cry        | ![](https://i.nuuls.com/4J3Mf.png) |  |
+| eyeroll    | ![](https://i.nuuls.com/cI7A6.png) |  |
+| heart_kiss | ![](https://i.nuuls.com/Vjm_8.png) |  |
+| laugh      | ![](https://i.nuuls.com/84gdy.png) |  |
+| rage       | ![](https://i.nuuls.com/UOVCf.png) |  |
