@@ -1,7 +1,7 @@
 ## Background
 ![Preview](https://i.imgur.com/IBbKBqn.jpg)
 
-## Chat Wheel Replacements
+## Replacements
 
 ### Text Only
 These chat wheel messages have been replaced. They are the chat wheel items that don't play any sound, and are available to everyone.
