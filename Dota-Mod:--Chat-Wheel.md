@@ -8,7 +8,7 @@ These chat wheel messages have been replaced. They are the chat wheel items that
 | Stun now! | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! |
 
 ### Text & Sound (Dota Plus)
-These chat wheel messages and associated sounds have been replaced. They are the chat wheel items that are available through Dota Plus. The PlaySound column provides the name of the replacement sound as found on the [official PlaySounds page](https://chatbot.admiralbulldog.live/playsounds).
+These chat wheel messages and associated sounds have been replaced. They are the chat wheel items that are available through Dota Plus. The "PlaySound" column provides the name of the replacement sound as found on the [official PlaySounds page](https://chatbot.admiralbulldog.live/playsounds).
 
 | Original       | Replacement                                                             | PlaySound     |
 |----------------|-------------------------------------------------------------------------|---------------|
