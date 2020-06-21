@@ -4,7 +4,7 @@
 ## Replacements
 
 ### Text Only
-These chat wheel messages have been replaced. They are the chat wheel items that don't play any sound, and are available to everyone.
+These chat wheel messages have been replaced. They are the chat wheel items that don't play any sound, and are available without Dota Plus.
 
 | Original  | Replacement |
 |-----------|-------------|
