@@ -70,15 +70,7 @@ Thanks [u/GambitOnReddit](https://www.reddit.com/r/AdmiralBulldog/comments/fajld
 ![Preview](https://i.imgur.com/2W4DzUW.png)
 
 ## Chat Wheel
-### TriHard Background
-![Preview](https://i.imgur.com/IBbKBqn.jpg)
-
-### Weaver
-TODO: "Ronnie Coleman here I come!" preview
-
-### Dota Plus Sounds
-![Preview 1](https://i.imgur.com/Pc89Wma.png)
-![Preview 2](https://i.imgur.com/WnylQPm.png)
+Please check [this page](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Dota-Mod-~-Chat-Wheel) for a list of all chat wheel replacements (including TriHard background, text & sounds).
 
 ## General Text
 ### Main Menu
