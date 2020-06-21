@@ -1,3 +1,6 @@
+## Background
+![Preview](https://i.imgur.com/IBbKBqn.jpg)
+
 ## Chat Wheel Replacements
 
 ### Text Only
