@@ -4,7 +4,7 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 0. Ensure you've got the [latest version of the app](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Installation) up and running.
 1. Make sure that Dota 2 is **closed**.
 2. Click "Dota mod" on the app's main screen.
-3. Tick the box to enable the mod.
+3. Tick the box to enable the mod. Wait for it to finish downloading.
 4. Open Dota and test it out!
 
 # What's in the Mod
