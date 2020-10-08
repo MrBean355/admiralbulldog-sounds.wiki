@@ -8,6 +8,14 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 4. Open Dota and test it out!
 
 # What's in the Mod
+## Index
+1. [Sounds](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Dota-Mod#sounds)
+2. [Heroes](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Dota-Mod#heroes)
+3. [Items](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Dota-Mod#items)
+4. [Chat Wheel](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Dota-Mod#chat-wheel)
+5. [General Text](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Dota-Mod#general-text)
+6. [Others](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Dota-Mod#others)
+
 ## Sounds
 ### Abilities
 Some abilities have different sounds. Click the links for previews!
@@ -122,6 +130,3 @@ Please check [this page](https://github.com/MrBean355/admiralbulldog-sounds/wiki
 This shows up when you launch the game, right before the main menu opens.
 
 ![Preview](https://i.imgur.com/G2OavUj.png)
-
-# Problems
-It's likely that as Dota releases updates, you'll see some strange text in game until there's a new mod update. You can disable the mod until there's a new update released.
