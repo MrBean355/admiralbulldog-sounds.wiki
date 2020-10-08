@@ -9,6 +9,7 @@ The app gives the ability to install a Dota 2 mod which customises the game by c
 
 # What's in the Mod
 ## Sounds
+### Abilities
 Some abilities have different sounds. Click the links for previews!
 - [Beastmaster - Primal Roar](https://youtu.be/9JiJgG0Ja1A)
 - [Crystal Maiden - Freezing Field](https://youtu.be/-Vr9dB_6ysU)
@@ -20,6 +21,14 @@ Some abilities have different sounds. Click the links for previews!
 - [Nature's Prophet - Teleportation](https://youtu.be/OQvd1wlZm28)
 - [Queen of Pain - Sonic Wave](https://youtu.be/Ae1NkcmnNfU)
 - [Witch Doctor - Death Ward](https://youtu.be/6_TWb65kjiY)
+
+### Voice Lines
+- Weaver: "the pattern is complete!" - ["Ronnie Coleman here I come!"](https://admiralbullbot.github.io/playsounds/files/bulldog/ronnie.ogg)
+
+![Ronnie Bruh](https://i.imgur.com/S1qugkf.png)
+
+### Miscellaneous
+- High Five - [Borat saying "high five!"](https://youtu.be/MCapEm8Nu7c?t=93)
 
 ## Heroes
 ### Ancient Apparition
@@ -108,6 +117,11 @@ Please check [this page](https://github.com/MrBean355/admiralbulldog-sounds/wiki
 
 ### Denying Creeps
 ![Preview](https://i.nuuls.com/sGMMU.png)
+
+### Startup Image
+This shows up when you launch the game, right before the main menu opens.
+
+![Preview](https://i.imgur.com/G2OavUj.png)
 
 # Problems
 It's likely that as Dota releases updates, you'll see some strange text in game until there's a new mod update. You can disable the mod until there's a new update released.
