@@ -8,13 +8,9 @@ The app can run on all operating systems (Windows, Mac & Linux). You'll need to 
 ## First Time Run
 1. **Important**: close Dota 2.
 2. Open the app by double-clicking the downloaded `.jar` file.
-    - Note that a "config.json" file and a "sounds" folder are created in the same folder as the `.jar` file.
+    - Having trouble here? [Try this](https://thegeekpage.com/unable-to-run-jar-files-in-windows-10-heres-the-solution/).
+3. Note that a "config.json" file and a "sounds" folder are created in the same folder as the `.jar` file.
     - Please don't touch them; they are needed by the app so it can run properly.
-3. If the file is opened in WinRAR or something similar, you should change the default app for opening JAR files to Java:
-    1. Click Start, search for "default apps" and open it.
-    2. Click "choose default apps by file type".
-    3. Find the "jar" file type.
-    4. Click the "choose a default" button and find your Java installation.
 4. Once the sounds have finished downloading, click "Done".
 5. The app will prompt you to locate your Dota 2 installation folder. Find it and select it.
 6. If all went well, you'll see a message saying it was successfully installed.
