@@ -1,4 +1,4 @@
-Replaces the icon and cast sound ("ARE YOU KIDDING ME?!") of Mask of Madness.
+Replaces the icon and [cast sound ("ARE YOU KIDDING ME?!")](https://youtu.be/_NbnECNUuAo) of Mask of Madness.
 
 *NOTE: The rename to Mask of Maldness is part of the base mod, due to Dota modding restrictions.*
 
