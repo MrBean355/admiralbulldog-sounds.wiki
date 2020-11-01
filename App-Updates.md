@@ -1,3 +1,0 @@
-The app will check for a newer version on startup. If there's a new version available, you'll see a popup which gives you the ability to download the update from within the app. Once it's been downloaded, you can delete the old `.JAR` file and run the new one. Please don't delete the `config.json` file, or all your settings will be lost!
-
-New sounds will be automatically downloaded when you start the app, so you don't need a new version when new sounds are added to the [PlaySounds page](https://chatbot.admiralbulldog.live/playsounds).
