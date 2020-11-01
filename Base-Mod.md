@@ -1,5 +1,3 @@
-# Base Mod
-
 ## Heroes
 ### Ancient Apparition
 ![Preview](https://i.imgur.com/jBSmZH2.jpg)

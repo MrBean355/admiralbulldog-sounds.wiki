@@ -1,4 +1,3 @@
-# Twitch Emotes
 Replaces some of the Dota 2 emoticons with similar Twitch emotes.
 
 | Name       | Original                           | Replacement                        | Animated? |

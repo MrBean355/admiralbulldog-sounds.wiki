@@ -1,4 +1,3 @@
-# Old Hero Icons
 Replaces the icons of some heroes, seen at the top of the screen during matches.
 
 ## Dazzle

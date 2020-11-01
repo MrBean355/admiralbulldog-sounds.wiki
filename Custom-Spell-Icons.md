@@ -1,4 +1,3 @@
-# Custom Spell Icons
 Replaces the default icons of some spells.
 
 ## Beastmaster - Primal Roar

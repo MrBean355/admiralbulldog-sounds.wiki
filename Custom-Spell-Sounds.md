@@ -1,4 +1,3 @@
-# Custom Spell Sounds
 Replaces the default sounds of some spells, as seen on Bulldog's streams. Click for previews.
 
 - [Beastmaster - Primal Roar](https://youtu.be/9JiJgG0Ja1A)
