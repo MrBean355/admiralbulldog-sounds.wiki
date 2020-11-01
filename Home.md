@@ -1,4 +1,4 @@
-### Allo! ![ZULUL](https://cdn.betterttv.net/emote/57b38e53d5472c5343820619/1x)
+Allo! ![ZULUL](https://cdn.betterttv.net/emote/57b38e53d5472c5343820619/1x)
 
 This is a desktop app that plays [AdmiralBulldog](https://www.twitch.tv/admiralbulldog) sound bites for various things that happen in your Dota 2 matches:
 
