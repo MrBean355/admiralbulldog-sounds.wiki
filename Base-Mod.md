@@ -25,6 +25,28 @@
 ### Scythe of Vyse
 ![Preview](https://i.imgur.com/2W4DzUW.png)
 
+## Voice Lines
+### Heroes
+- Weaver: "the pattern is complete!" - ["Ronnie Coleman here I come!"](https://admiralbullbot.github.io/playsounds/files/bulldog/ronnie.ogg).
+
+![Ronnie Bruh](https://i.imgur.com/S1qugkf.png)
+
+### Chat Wheel: Text Only
+Replaces these Dota Plus voice lines with the corresponding PlaySounds.
+- "Stun now!" - "STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?!"
+
+### Chat Wheel: Voice Lines
+Replaces these Dota Plus voice lines with the corresponding PlaySounds.
+
+| Original       | Replacement                                                             | PlaySound     |
+|----------------|-------------------------------------------------------------------------|---------------|
+| Frog           | Bruh                                                                    | bruh          |
+| Crash and burn | Oh no no no PepeLaugh                                                   | ohnonono      |
+| Crybaby        | BabyRage                                                                | babyrage      |
+| Kiss           | Fuck ♂ you                                                              | lowfuckyou    |
+| Crowd Groan    | Dude, cover the exits! Are you kidding me? Are you fucking kidding me?! | covertheexits |
+| Headshake      | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! | malding       |
+
 ## General
 ### Chat Wheel: TriHard Background
 ![Preview](https://i.imgur.com/QLquQW9.png)
@@ -67,28 +89,6 @@ This shows up when you launch the game, right before the main menu opens.
 
 ### Haste Rune
 ![Preview](https://i.imgur.com/X78xttd.png)
-
-## Voice Lines
-### Heroes
-- Weaver: "the pattern is complete!" - ["Ronnie Coleman here I come!"](https://admiralbullbot.github.io/playsounds/files/bulldog/ronnie.ogg).
-
-![Ronnie Bruh](https://i.imgur.com/S1qugkf.png)
-
-### Chat Wheel: Text Only
-Replaces these Dota Plus voice lines with the corresponding PlaySounds.
-- "Stun now!" - "STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?!"
-
-### Chat Wheel: Voice Lines
-Replaces these Dota Plus voice lines with the corresponding PlaySounds.
-
-| Original       | Replacement                                                             | PlaySound     |
-|----------------|-------------------------------------------------------------------------|---------------|
-| Frog           | Bruh                                                                    | bruh          |
-| Crash and burn | Oh no no no PepeLaugh                                                   | ohnonono      |
-| Crybaby        | BabyRage                                                                | babyrage      |
-| Kiss           | Fuck ♂ you                                                              | lowfuckyou    |
-| Crowd Groan    | Dude, cover the exits! Are you kidding me? Are you fucking kidding me?! | covertheexits |
-| Headshake      | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! | malding       |
 
 ### Miscellaneous
 - High Five - [Borat saying "high five!"](https://youtu.be/MCapEm8Nu7c?t=93)
