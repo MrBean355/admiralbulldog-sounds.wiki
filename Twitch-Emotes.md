@@ -1,0 +1,10 @@
+# Twitch Emotes
+Replaces some of the Dota 2 emoticons with similar Twitch emotes.
+
+| Name       | Original                           | Replacement                        | Animated? |
+|------------|------------------------------------|------------------------------------|-----------|
+| cry        | ![](https://i.nuuls.com/4J3Mf.png) | ![](https://i.nuuls.com/wQmkD.png) | ✅       |
+| eyeroll    | ![](https://i.nuuls.com/cI7A6.png) | ![](https://i.nuuls.com/ErhEw.png) | ❌       |
+| heart_kiss | ![](https://i.nuuls.com/Vjm_8.png) | ![](https://i.nuuls.com/yemlx.png) | ✅       |
+| laugh      | ![](https://i.nuuls.com/84gdy.png) | ![](https://i.nuuls.com/iC3X3.png) | ✅       |
+| rage       | ![](https://i.nuuls.com/UOVCf.png) | ![](https://i.nuuls.com/HRncI.png) | ✅       |

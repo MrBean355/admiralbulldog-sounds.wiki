@@ -1,0 +1,96 @@
+# Base Mod
+
+## Heroes
+### Ancient Apparition
+![Preview](https://i.imgur.com/jBSmZH2.jpg)
+
+### Treant Protector
+![Preview](https://i.imgur.com/Gc4gzcI.jpg)
+
+## Items
+### Black King Bar
+![Preview](https://i.imgur.com/rbNo8ya.png)
+
+### Dagon
+![Preview 1](https://i.imgur.com/2mtDXNV.png)
+![Preview 2](https://i.imgur.com/ZqrN7mc.png)
+![Preview 3](https://i.imgur.com/Cf1DRTu.png)
+![Preview 4](https://i.imgur.com/tzdDKuz.png)
+![Preview 5](https://i.imgur.com/z4M8eEj.png)
+
+### Diffusal Blade
+![Preview](https://i.imgur.com/F711RNy.png)
+
+### Royal Jelly
+![Preview](https://i.imgur.com/TtuNO80.png)
+
+### Scythe of Vyse
+![Preview](https://i.imgur.com/2W4DzUW.png)
+
+## General
+### Chat Wheel: TriHard Background
+![Preview](https://i.imgur.com/QLquQW9.png)
+
+### Talent Tree: TreeHard Background
+![Preview](https://i.imgur.com/3Eof3Ld.png)
+
+### Report Player: Cheating Icon
+![Preview](https://i.imgur.com/DTJXYFx.png)
+
+### Post-game Survey
+TODO: Add updated screenshot.
+![Preview](https://i.imgur.com/07c1CSa.jpg)
+
+### Searching For Match
+![Preview](https://i.imgur.com/frY6K0c.png)
+![Preview](https://i.imgur.com/QM4tdI4.png)
+
+### Game is Paused
+![Preview](https://i.imgur.com/zIPQFcg.png)
+
+### Tipping
+![Preview](https://i.imgur.com/PijQbMQ.jpg)
+
+### Server Locations
+#### Matchmaking
+![Preview](https://i.imgur.com/yvAly9x.png)
+
+#### Custom Lobby
+![Preview](https://i.imgur.com/tpUoHho.png)
+
+### Startup Image
+This shows up when you launch the game, right before the main menu opens.
+
+![Preview](https://i.imgur.com/G2OavUj.png)
+
+## Runes
+### Bounty Rune
+![Preview](https://i.imgur.com/b1U74qN.jpg)
+
+### Haste Rune
+![Preview](https://i.imgur.com/X78xttd.png)
+
+## Voice Lines
+### Heroes
+- Weaver: "the pattern is complete!" - ["Ronnie Coleman here I come!"](https://admiralbullbot.github.io/playsounds/files/bulldog/ronnie.ogg).
+
+![Ronnie Bruh](https://i.imgur.com/S1qugkf.png)
+
+### Chat Wheel: Text Only
+Replaces these Dota Plus voice lines with the corresponding PlaySounds.
+- "Stun now!" - "STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?!"
+
+### Chat Wheel: Voice Lines
+Replaces these Dota Plus voice lines with the corresponding PlaySounds.
+
+| Original       | Replacement                                                             | PlaySound     |
+|----------------|-------------------------------------------------------------------------|---------------|
+| Frog           | Bruh                                                                    | bruh          |
+| Crash and burn | Oh no no no PepeLaugh                                                   | ohnonono      |
+| Crybaby        | BabyRage                                                                | babyrage      |
+| Kiss           | Fuck ♂ you                                                              | lowfuckyou    |
+| Crowd Groan    | Dude, cover the exits! Are you kidding me? Are you fucking kidding me?! | covertheexits |
+| Headshake      | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! | malding       |
+
+### Miscellaneous
+- High Five - [Borat saying "high five!"](https://youtu.be/MCapEm8Nu7c?t=93)
