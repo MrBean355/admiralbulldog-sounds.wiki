@@ -32,7 +32,7 @@
 ![Ronnie Bruh](https://i.imgur.com/S1qugkf.png)
 
 ### Chat Wheel: Text Only
-Replaces these Dota Plus voice lines with the corresponding PlaySounds.
+Replaces these chat wheel messages. No DotaPlus required, but no sound plays.
 - "Stun now!" - "STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?!"
 
 ### Chat Wheel: Voice Lines
