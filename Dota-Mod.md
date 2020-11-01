@@ -15,15 +15,15 @@ There are a few different mods that can be used. Click on them to see their cont
 
 *NOTE 2: Update to app version 1.11.0 or higher to use these mods.*
 
-- [Base mod](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
-- [Custom spell icons](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
-- [Custom spell sounds](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
-- [EleGiggle deny icon](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
-- [FatMango](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
-- [Mask of Maldness](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
-- [Old hero icons](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
-- [Twitch emotes](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
-- [YEP ping effect](https://github.com/MrBean355/admiralbulldog-sounds/wiki)
+- [Base mod](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Base-Mod)
+- [Custom spell icons](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Custom-Spell-Icons)
+- [Custom spell sounds](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Custom-Spell-Sounds)
+- [EleGiggle deny icon](https://github.com/MrBean355/admiralbulldog-sounds/wiki/EleGiggle-Deny)
+- [FatMango](https://github.com/MrBean355/admiralbulldog-sounds/wiki/FatMango)
+- [Mask of Maldness](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Mask-of-Maldness)
+- [Old hero icons](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Old-Hero-Icons)
+- [Twitch emotes](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Twitch-Emotes)
+- [YEP ping effect](https://github.com/MrBean355/admiralbulldog-sounds/wiki/YEP-Ping)
 
 ## Feedback
 If you have any feedback, problems or suggestions, please contact me on [my Discord server](https://discord.gg/pEV4mW5).
