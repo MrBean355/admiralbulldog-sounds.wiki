@@ -35,3 +35,13 @@ The heal sound trigger has a special option for the chance to play. If enabled, 
 You can choose how often the "as time goes on" trigger will happen. The delay in between each sound will be randomised between the min and max.
 
 ![Randomly](https://i.imgur.com/31DdsRQ.png)
+
+# Sound Manager
+On the app's home screen, click "Change sounds", then "Manage sounds". This will show a table of all the sound bites and sound triggers. You can easily see and change which sounds are enabled for each trigger.
+
+![Manager](https://i.imgur.com/D3NOJBP.png)
+
+# Volume Manager
+This is accessible from the sound manager screen. You can adjust the volume of specific sounds, since some are louder than others.
+
+![Volumes](https://i.imgur.com/FcjbKS2.png)
