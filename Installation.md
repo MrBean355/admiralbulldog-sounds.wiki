@@ -1,26 +1,28 @@
 ## Requirements
-The app can run on all operating systems (Windows, Mac & Linux). You'll need to have [Java](https://www.oracle.com/technetwork/java/javase/downloads/index.html) installed on your machine. I strongly recommend having Java 8 or higher.
+The app can run on all operating systems (Windows, Mac & Linux). You'll need to have Java installed on your machine. I strongly recommend having [Java 8](https://www.java.com/en/download) or higher.
 
 ## Download
-1. Download the `.jar` file for the [latest release](https://github.com/MrBean355/admiralbulldog-sounds/releases/latest).
+1. Download the [latest release's `.jar` file](https://github.com/MrBean355/admiralbulldog-sounds/releases/latest) for your operating system (e.g. `admiralbulldog-sounds-win-x.jar` for Windows).
 2. Move the downloaded file to somewhere easy to access (e.g. on your desktop).
 
 ## First Time Run
-1. **Important**: close Dota 2.
-2. Open the app by double-clicking the downloaded `.jar` file.
+1. Open the app by double-clicking the downloaded `.jar` file.
     - Having trouble here? [Try this](https://thegeekpage.com/unable-to-run-jar-files-in-windows-10-heres-the-solution/).
-3. Note that a "config.json" file and a "sounds" folder are created in the same folder as the `.jar` file.
-    - Please don't touch them; they are needed by the app so it can run properly.
-4. Once the sounds have finished downloading, click "Done".
-5. The app will prompt you to locate your Dota 2 installation folder. Find it and select it.
-6. If all went well, you'll see a message saying it was successfully installed.
+    - Note that a `config.json` file and a `sounds` folder are created in the same folder as the `.jar` file.
+      - Please don't touch them; they are needed by the app so it can run properly.
+      - If you move the `.jar` file, be sure to move the `config.json` file and `sounds` folder to the same place, or you will lose your settings!
+2. The app will ask you to navigate to your Dota folder, so that it can communicate with Dota 2.
+    - Nothing illegal is being done! See [here](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Game-Files) for more info.
+3. Once you've chosen your Dota folder, the app will download the available sound bites.
+4. Once the sounds have finished downloading, you're ready to use the app!
+5. Restart Dota 2 if it was open during installation.
 
 ## Test Your Setup
-1. Open the app by double-clicking the downloaded `.jar` file.
+1. Make sure the app is opened and installed (see above).
 2. Open Dota 2.
 3. Enter Hero Demo Mode.
-4. If you see this screen, you're ready to go:<br/>
-![](https://i.imgur.com/Ppzp1sa.png)
+4. If you see this screen, the app is working:<br/>
+![Connected](https://i.imgur.com/KwV6kN2.png)
 5. You can also trigger one of the events that you have enabled on the app (e.g. use Smoke of Deceit). 
 6. If the app doesn't show the above screen after entering Hero Demo Mode, carefully go through the setup steps again.
-7. Still no luck? Check out the "Help" wiki page.
+7. Still no luck? Check out the [help section](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Help).
