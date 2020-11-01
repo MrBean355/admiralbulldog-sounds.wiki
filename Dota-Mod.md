@@ -1,5 +1,3 @@
-# AdmiralBulldog Dota Mod
-
 The app allows you to install Dota 2 mods which customise the game by changing various sounds, icons and text. They aim to replicate what AdmiralBulldog's game looks like on his streams.
 
 ## Installation
