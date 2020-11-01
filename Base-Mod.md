@@ -47,7 +47,18 @@ Replaces these Dota Plus voice lines with the corresponding PlaySounds.
 | Crowd Groan    | Dude, cover the exits! Are you kidding me? Are you fucking kidding me?! | covertheexits |
 | Headshake      | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! | malding       |
 
+## Runes
+### Bounty Rune
+![Preview](https://i.imgur.com/b1U74qN.jpg)
+
+### Haste Rune
+![Preview](https://i.imgur.com/X78xttd.png)
+
 ## General
+
+### High Five
+[Borat saying "high five!"](https://youtu.be/MCapEm8Nu7c?t=93)
+
 ### Chat Wheel: TriHard Background
 ![Preview](https://i.imgur.com/QLquQW9.png)
 
@@ -82,13 +93,3 @@ TODO: Add updated screenshot.
 This shows up when you launch the game, right before the main menu opens.
 
 ![Preview](https://i.imgur.com/G2OavUj.png)
-
-## Runes
-### Bounty Rune
-![Preview](https://i.imgur.com/b1U74qN.jpg)
-
-### Haste Rune
-![Preview](https://i.imgur.com/X78xttd.png)
-
-### Miscellaneous
-- High Five - [Borat saying "high five!"](https://youtu.be/MCapEm8Nu7c?t=93)
