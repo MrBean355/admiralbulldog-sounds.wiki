@@ -45,3 +45,12 @@ On the app's home screen, click "Change sounds", then "Manage sounds". This will
 This is accessible from the sound manager screen. You can adjust the volume of specific sounds, since some are louder than others.
 
 ![Volumes](https://i.imgur.com/FcjbKS2.png)
+
+# Settings
+There's a settings screen (accessible from the home screen) which has various miscellaneous settings.
+- App volume: master volume for sounds played on your computer.
+- Minimize to tray: minimize the app to the system tray.
+- Always show tray icon: show the tray icon even when not minimized.
+- Check for updates: how often to check for updates to the app, sound bites and mods.
+
+![Settings](https://i.imgur.com/PceMpxd.png)
