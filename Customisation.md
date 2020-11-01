@@ -1,20 +1,37 @@
-## Enable/Disable Sound Events
-Simply start the app and click the "Change sounds" button.
-From there, you can enable or disable certain sound byte events by un-ticking the corresponding checkbox.
+To get started with customisation, click "Change sounds" on the app's home screen.
 
-![](https://github.com/MrBean355/admiralbulldog-sounds/raw/develop/docs/sound_byte_toggling.PNG)
+## Basic Setup
+By default, no sounds will play. You need to enable some sound triggers and choose some sound bites to play.
 
-## Choose Sound Bytes
-Each sound event from above can be configured to play any sound bytes.
-Click the settings cog next to a sound byte event to choose which sounds can be played for that event.
-When that event happens, one of the selected sounds will get randomly chosen to be played.
+![Disabled triggers](https://i.imgur.com/o991q18.png)
 
-![](https://i.imgur.com/67Mqj45.png)
+1. Click the cog icon next to a trigger (e.g. bounty runes are spawning).
+2. Tick the box next to "Enable".
+3. Click "Choose sounds".
+4. Tick the sounds that you want to play when this trigger happens. A random sound will be chosen each time.
+5. Click "Save" when you're done.
 
-Remember to click "Save" when you're done choosing sounds!
+## Chance to Play
+You can choose the chance to play a sound when the trigger happens. For example, choosing 33% for the death trigger, means that every time you die, there's a 33% chance that a sound is played.
 
-## Discord Bot
-Please see the [Discord Bot page](Discord-Bot).
+![Chance](https://i.imgur.com/z5TpJIY.png)
 
-## Change The Volume
-Simply start the app and click the "Change sounds" button. The volume can be adjusted using the slider. Note that this volume does **not** affect sounds played through Discord. 
+## Playback Speed
+You can choose the min & max speed at which sounds are played. Sounds will be played at a random speed between the min and max. You can click "Test" to test out different playback speeds. Unfortunately this doesn't work for sounds played through Discord.
+
+![Rate](https://i.imgur.com/zTQkXGH.png)
+
+## Bounty Rune Timer
+You can choose how many seconds before the bounty runes spawn to play a sound.
+
+![Roons](https://i.imgur.com/FKIPxb1.png)
+
+## Smart Heal Chance
+The heal sound trigger has a special option for the chance to play. If enabled, the chance to play will be higher for larger heals.
+
+![EEL](https://i.imgur.com/ldWDTV0.png)
+
+## As Time Goes On
+You can choose how often the "as time goes on" trigger will happen. The delay in between each sound will be randomised between the min and max.
+
+![Randomly](https://i.imgur.com/31DdsRQ.png)
