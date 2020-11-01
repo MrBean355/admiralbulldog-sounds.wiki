@@ -29,6 +29,9 @@ It can play automatic sounds (e.g. the bounty runes sound) and manual sounds by 
 
 ![Discord](https://i.imgur.com/gCKJRDT.png)
 
+## Available Commands
+To see a list of available commands, click the "Bot commands" button in the app.
+
 ## Sound Board
 1. To customise the sound board, click the "Sound board" button.
 2. Click the "Customise" button.
@@ -37,9 +40,6 @@ It can play automatic sounds (e.g. the bounty runes sound) and manual sounds by 
 5. Click any sound to play it through Discord.
 
 ![Sound board](https://i.imgur.com/0IA5biB.png)
-
-## Available Commands
-To see a list of available commands, click the "Bot commands" button in the app.
 
 ## Troubleshooting
 If sounds aren't being played through Discord, here's some things to try:
