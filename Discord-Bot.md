@@ -12,6 +12,7 @@ It can play automatic sounds (e.g. the bounty runes sound) and manual sounds by 
 ![](https://i.imgur.com/2zFs8T6.png)
 7. Type `!magic` in a text channel *that the bot has permission to read*.
 8. The bot will send you a private message with your "magic number". Copy this now.
+    - Don't give this magic number to anyone else!
 9. Paste your magic number in the text box within the app.
 10. You'll see a green dot along with your server name if the magic number is correct.
 
