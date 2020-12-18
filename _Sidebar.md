@@ -1,3 +1,4 @@
+### Menu
 - [Home](Home)
 - [Installation](Installation)
 - [Discord Bot](Discord-Bot)
