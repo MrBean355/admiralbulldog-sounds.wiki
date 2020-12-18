@@ -20,6 +20,7 @@ There are a few different mods that can be used. Click on them to see their cont
 - [Custom spell sounds](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Custom-Spell-Sounds)
 - [EleGiggle deny icon](https://github.com/MrBean355/admiralbulldog-sounds/wiki/EleGiggle-Deny)
 - [FatMango](https://github.com/MrBean355/admiralbulldog-sounds/wiki/FatMango)
+- [Manly Bullwhip](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Manly-Bullwhip)
 - [Mask of Maldness](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Mask-of-Maldness)
 - [Old hero icons](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Old-Hero-Icons)
 - [Twitch emotes](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Twitch-Emotes)
