@@ -1,4 +1,6 @@
-Replaces the icon of Enchanted Mango and Mango Tree. Also replaces the Mango eating sound.
+Replaces the icon and sound effect of Enchanted Mango.
+
+[Click here](https://www.youtube.com/watch?v=bqyVVQRkj5U) for a preview.
 
 *NOTE: The rename to FatMango is part of the base mod, due to Dota modding restrictions.*
 
