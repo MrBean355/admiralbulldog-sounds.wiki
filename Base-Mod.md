@@ -7,6 +7,10 @@
 
 ## Items
 ### Black King Bar
+- Renamed to `sadKEK Bar`.
+- Changed icon to `admiralSadKEK` emote..
+- Added `sadKEK` effect around the caster. [Video preview](https://www.youtube.com/watch?v=MA4xg0hKiRo).
+
 ![Preview](https://i.imgur.com/rbNo8ya.png)
 
 ### Dagon
