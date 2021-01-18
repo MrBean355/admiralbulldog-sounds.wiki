@@ -96,3 +96,6 @@ Replaces these Dota Plus voice lines with the corresponding PlaySounds.
 This shows up when you launch the game, right before the main menu opens.
 
 ![Preview](https://i.imgur.com/G2OavUj.png)
+
+## Changelog
+- 17 January 2021: [Added `sadKEK` effect on BKB casters.](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Base-Mod#black-king-bar)
