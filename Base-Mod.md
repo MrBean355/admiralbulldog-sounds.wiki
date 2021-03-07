@@ -99,3 +99,10 @@ This shows up when you launch the game, right before the main menu opens.
 
 ## Changelog
 - 17 January 2021: [Added `sadKEK` effect on BKB casters.](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Base-Mod#black-king-bar)
+- 7 March 2021: Made various small adjustments to some text:
+  - Chat wheel messages
+  - Rage quit message
+  - Server locations
+  - Tipping message
+  - Abandon/leave dialog
+  - Post-game survey screen
