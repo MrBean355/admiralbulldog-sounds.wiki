@@ -37,7 +37,7 @@
 
 ### Chat Wheel: Text Only
 Replaces these chat wheel messages. Dota Plus isn't required, but no sound plays.
-- "Stun now!" - "STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?!"
+- "Stun now!" - "STUN HIM! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?!"
 
 ### Chat Wheel: Voice Lines
 Replaces these Dota Plus voice lines with the corresponding PlaySounds.
@@ -49,7 +49,7 @@ Replaces these Dota Plus voice lines with the corresponding PlaySounds.
 | Crybaby        | BabyRage                                                                | babyrage      |
 | Kiss           | Fuck ♂ you                                                              | lowfuckyou    |
 | Crowd Groan    | Dude, cover the exits! Are you kidding me? Are you fucking kidding me?! | covertheexits |
-| Headshake      | STUN HIM!!! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?! | malding       |
+| Headshake      | STUN HIM! WHAT ARE YOU DOING?! ARE YOU KIDDING ME?! Are you kidding?!   | malding       |
 
 ## Runes
 ### Bounty Rune
@@ -83,14 +83,14 @@ Replaces these Dota Plus voice lines with the corresponding PlaySounds.
 ![Preview](https://i.imgur.com/zIPQFcg.png)
 
 ### Tipping
-![Preview](https://i.imgur.com/PijQbMQ.jpg)
+![Preview](https://i.imgur.com/jyEO0v5.jpg)
 
 ### Server Locations
 #### Matchmaking
-![Preview](https://i.imgur.com/yvAly9x.png)
+![Preview](https://i.imgur.com/85yZn9Y.png)
 
 #### Custom Lobby
-![Preview](https://i.imgur.com/tpUoHho.png)
+![Preview](https://i.imgur.com/59bNItO.png)
 
 ### Startup Image
 This shows up when you launch the game, right before the main menu opens.
