@@ -73,7 +73,7 @@ Replaces these Dota Plus voice lines with the corresponding PlaySounds.
 ![Preview](https://i.imgur.com/DTJXYFx.png)
 
 ### Post-game Survey
-![Preview](https://i.imgur.com/xYh05zM.png)
+![Preview](https://i.imgur.com/cTZqtMt.png)
 
 ### Searching For Match
 ![Preview](https://i.imgur.com/frY6K0c.png)
