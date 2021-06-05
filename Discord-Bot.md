@@ -10,19 +10,19 @@ It can play automatic sounds (e.g. the bounty runes sound) and manual sounds by 
 5. You'll be taken to the official Discord website. Authorize the bot to join your server.
 6. The bot should now appear in your server:<br/>
 ![](https://i.imgur.com/2zFs8T6.png)
-7. Type `!magic` in a text channel *that the bot has permission to read*.
-8. The bot will send you a private message with your "magic number". Copy this now.
+7. Type `/magicnumber` in a text channel *that the bot has permission to read*.
+8. The bot will reply with your "magic number". Copy this now.
     - Don't give this magic number to anyone else!
 9. Paste your magic number in the text box within the app.
 10. You'll see a green dot along with your server name if the magic number is correct.
 
 ## Bot Usage
 1. Join a voice channel in your Discord server. Make sure that the bot has permission to join & speak in that channel!
-2. Type `!roons` in a text channel *that the bot has permission to read*.
+2. Type `/join` in a text channel *that the bot has permission to read*.
 3. The bot will join your voice channel and play the sounds you've chosen.
 4. The sound board in the app can be used to manually play any sound through Discord.
-5. When you're done, type `!seeya` to disconnect the bot from the voice channel.
-6. You can also use `!follow` to make the bot follow you when you join & leave voice channels.
+5. When you're done, type `/leave` to disconnect the bot from the voice channel.
+6. You can also use `/follow` to make the bot follow you when you join & leave voice channels.
 
 ## Bot Customisation
 1. Tick the sound events that you want to be played through Discord.
