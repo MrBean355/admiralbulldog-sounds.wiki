@@ -4,6 +4,7 @@ Since a patch on [14 January 2022](https://www.reddit.com/r/DotA2/comments/s46mj
 3. Click `GENERAL` on the left-hand side.
 4. In the `LAUNCH OPTIONS` text box, add this: `-language bulldog`.
     1. If there is already text in the box, add a space before adding the new text. For example: `-dx11 -novid -language bulldog`
+5. To disable the mods, simply remove the `-language bulldog` launch option.
 
 #### ⚠️ Warning
 If you have already added a `-language` option in the past, it may not work if you also add one for the Bulldog mods.
