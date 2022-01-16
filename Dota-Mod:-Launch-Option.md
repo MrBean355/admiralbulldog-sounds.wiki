@@ -3,7 +3,7 @@ Since a patch on [14 January 2022](https://www.reddit.com/r/DotA2/comments/s46mj
 2. Right-click on Dota 2 and click `Properties`.
 3. Click `GENERAL` on the left-hand side.
 4. In the `LAUNCH OPTIONS` text box, add this: `-language bulldog`.
-    1. If there is already text in the box, add a space before adding the new text. For example: `-dx11 -novid -language bulldog`
+    1. If there is already text in the box, add a space before adding the new text. For example: `-dx11 -language bulldog`
 5. To disable the mods, simply remove the `-language bulldog` launch option.
 
 ![Launch options screenshot](https://i.imgur.com/c1EnupO.png)
