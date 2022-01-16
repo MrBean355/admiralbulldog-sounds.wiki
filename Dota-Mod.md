@@ -11,9 +11,7 @@ The app allows you to install Dota 2 mods which customise the game by changing v
 ## Mod Parts
 There are a few different mods that can be used. Click on them to see their content.
 
-*NOTE 1: Due to modding restrictions, all text replacements are in the base mod.*
-
-*NOTE 2: Update to app version 1.11.0 or higher to use these mods.*
+ℹ️ *Note: Due to modding restrictions, all text replacements are in the base mod.*
 
 - [Base mod](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Base-Mod)
 - [Custom spell icons](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Custom-Spell-Icons)
