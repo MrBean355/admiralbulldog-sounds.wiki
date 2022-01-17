@@ -5,8 +5,9 @@ The app allows you to install Dota 2 mods which customise the game by changing v
 2. Make sure that Dota 2 is **closed**.
 3. Click "Dota mods" on the app's main screen.
 4. Tick the mods that you'd like to use. You can see more info by clicking the question mark icon.
-5. Click "Save", then "OK" and wait for the downloads to finish.
-6. Open Dota and test out the mods!
+5. Click "Download", then "Next" and wait for the downloads to finish.
+6. Add the Dota 2 launch option `-language bulldog` to enable the mods. [More Info here](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Dota-Mod:-Launch-Option).
+7. Open Dota and test them out!
 
 ## Mod Parts
 There are a few different mods that can be used. Click on them to see their content.
