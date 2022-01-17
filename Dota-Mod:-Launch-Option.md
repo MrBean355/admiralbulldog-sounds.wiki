@@ -1,5 +1,5 @@
 Since a patch on [14 January 2022](https://www.reddit.com/r/DotA2/comments/s46mj8/dota_2_update_for_11422_11522_utc/), the only way to enable Dota mods is to add a Dota 2 launch option through Steam. For now, this must be done manually.
-1. Open the Steam desktop app.
+1. Open the Steam desktop client.
 2. Right-click on Dota 2 and click `Properties`.
 3. Click `GENERAL` on the left-hand side.
 4. In the `LAUNCH OPTIONS` text box, add this: `-language bulldog`.
