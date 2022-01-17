@@ -2,7 +2,7 @@ Replaces some of the Dota 2 emoticons with similar Twitch emotes.
 
 | Name       | Original                           | Replacement                        | Animated? |
 |------------|------------------------------------|------------------------------------|-----------|
-| crazy      | ![](https://i.nuuls.com/q7QhE.png) | ![](https://i.nuuls.com/EuFSG.png) | ✅       |
+| crazy      | ![](https://i.nuuls.com/JRjc2.png) | ![](https://i.nuuls.com/Oblkv.png) | ✅       |
 | cry        | ![](https://i.nuuls.com/4J3Mf.png) | ![](https://i.nuuls.com/wQmkD.png) | ✅       |
 | eyeroll    | ![](https://i.nuuls.com/cI7A6.png) | ![](https://i.nuuls.com/ErhEw.png) | ❌       |
 | heart_kiss | ![](https://i.nuuls.com/Vjm_8.png) | ![](https://i.nuuls.com/yemlx.png) | ✅       |
