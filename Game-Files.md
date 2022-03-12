@@ -12,18 +12,12 @@ You can find more information on GSI [here](https://developer.valvesoftware.com/
 ## Dota Mods
 If you enable one or more Dota mods, two things happen in the Dota files:
 1. Copy the mods' content VPK files.
-2. Modify `gameinfo.gi` to enable the mods.
+2. Use the `-language bulldog` launch option to enable the mods.
 
 ### VPK File
 This is just an archive file (similar to a ZIP file) which is downloaded from this project's page. It contains all the mod's content (e.g. custom sounds & icons).
 
 The file is just copied into this folder: `dota 2 beta/game/mod_name/`.
 
-### gameinfo.gi File
-This is a text file that the app modifies: `dota 2 beta/game/dota/gameinfo.gi`. We need to load the mods' content before the game's normal content, thereby replacing some assets.
-
-The only change in this file is to add a single line per enabled mod: 
-```
-Game				mod_name
-```
-To my knowledge, this is also not illegal. We're aren't modifying the game's content files; we're asking Dota to load the mod's content first. I've been using mods since December 2019, and haven't had any issues with Valve. Other people using the mod haven't reported issues yet.
+### Launch Option
+This launch option allows us to override certain Dota 2 assets (e.g. sounds, icons & text). To my knowledge, this is also not illegal. We're aren't _modifying_ the game's content files; we're asking Dota to load the mod's content first. I've been using mods since December 2019, and haven't had any issues with Valve. Other people using the mod haven't reported issues yet.
