@@ -16,6 +16,13 @@ The app can run on all operating systems (Windows, Mac & Linux). You'll need to 
 3. Once you've chosen your Dota folder, the app will download the available sound bites.
 4. Once the sounds have finished downloading, you're ready to use the app!
 5. Restart Dota 2 if it was open during installation.
+6. Add the `-gamestateintegration` launch option:
+    1. Open the Steam desktop client.
+    2. Right-click on Dota 2 and click `Properties`.
+    3. Click `GENERAL` on the left-hand side.
+    4. In the `LAUNCH OPTIONS` text box, add this: `-gamestateintegration`.
+        - If there is already text in the box, add a space before adding the new text. For example: `-dx11 -gamestateintegration`
+    5. [Valve has noted](https://www.reddit.com/r/DotA2/comments/tc7tml/game_state_integration_is_broken_after_today_patch/i0byfr8/?utm_source=reddit&utm_medium=web2x&context=3) that this may cause performance issues for some people. If you are affected, simply remove the launch option. Unfortunately you won't be able to use the app in this case.
 
 ## Test Your Setup
 1. Make sure the app is opened and installed (see above).
