@@ -31,7 +31,17 @@ It can play automatic sounds (e.g. the bounty runes sound) and manual sounds by 
 ![Discord](https://i.imgur.com/gCKJRDT.png)
 
 ## Available Commands
-To see a list of available commands, click the "Bot commands" button in the app.
+* `join`- join your current voice channel.
+* `leave` - leave the voice channel.
+* `follow` - follow you when you join & leave voice channels.
+* `following` - check who the bot is following.
+* `unfollow` - stop following.
+* `magic-number` - show your magic number for the server.
+* `new-magic-number` - create a new magic number for the server (if the previous one was leaked).
+* `volume` - show the bot's volume for playing sounds in voice channels.
+* `set-volume` - update the bot's volume.
+* `help` - display some basic commands and a link to this page.
+* `feedback` - send the developer some feedback.
 
 ## Sound Board
 1. To customise the sound board, click the "Sound board" button.
