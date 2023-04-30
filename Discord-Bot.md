@@ -3,7 +3,7 @@ There's a [Discord](http://discordapp.com) bot which can join your voice channel
 It can play automatic sounds (e.g. the bounty runes sound) and manual sounds by using a sound board.
 
 ## Initial Setup
-1. Ensure you've correctly [set up the app](../Installation) to play sounds.
+1. Ensure you've correctly [set up the app](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Installation) to play sounds.
 2. Open the app and click the "Discord bot" button.
 3. Tick the box to enable the bot.
 4. Click the "Invite bot to server" link.
